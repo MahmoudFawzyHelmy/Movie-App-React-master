@@ -47,7 +47,7 @@ export default function MovieDetails() {
   if (status === "loading") {
     return (
       <motion.div
-        className="min-vh-100 d-flex align-items-start py-5"
+        className="movie-details-page min-vh-100 d-flex align-items-start py-5"
         style={{
           background:
             "linear-gradient(180deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.9) 100%)",

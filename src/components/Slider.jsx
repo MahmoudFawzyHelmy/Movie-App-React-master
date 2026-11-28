@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Carousel, Button } from "react-bootstrap";
 import { FaPlay } from "react-icons/fa";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 export default function Slider() {
   const [index, setIndex] = useState(0);
@@ -18,9 +19,9 @@ export default function Slider() {
   }, []);
 
   const slides = [
-    { bgImage: "public/img/slider1.png" },
-    { bgImage: "public/img/slider2.png" },
-    { bgImage: "public/img/slider3.png" },
+    { bgImage: "/img/slider1.png" },
+    { bgImage: "/img/slider2.png" },
+    { bgImage: "/img/slider3.png" },
   ];
 
   return (
@@ -33,11 +34,12 @@ export default function Slider() {
       {slides.map((slide, idx) => (
         <Carousel.Item key={idx}>
           <div
+            className="home-hero"
             style={{
               backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url(${slide.bgImage})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
-              height: "80vh",
+              height: "min(80vh, 760px)",
               display: "flex",
               flexDirection: "column",
               justifyContent: "flex-end",
@@ -51,12 +53,7 @@ export default function Slider() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              style={{
-                fontSize: "3rem",
-                fontWeight: "bold",
-                marginBottom: "20px",
-                textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)",
-              }}
+              className="home-hero__title"
             >
               The Best Streaming Experience
             </motion.h1>
@@ -65,12 +62,7 @@ export default function Slider() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.6 }}
-              style={{
-                fontSize: "1rem",
-                maxWidth: "1000px",
-                marginBottom: "30px",
-                textShadow: "1px 1px 2px rgba(0, 0, 0, 0.5)",
-              }}
+              className="home-hero__description"
             >
               StreamVibe is the best streaming experience for watching your
               favorite movies and shows on demand, anytime, anywhere. With
@@ -86,19 +78,11 @@ export default function Slider() {
               transition={{ delay: 0.6, duration: 0.5 }}
             >
               <Button
+                as={Link}
+                to="/movies&shows"
                 variant="danger"
                 className="slider-button d-flex justify-content-center align-items-center"
                 size="lg"
-                style={{
-                  background: "var(--main-color)",
-                  gap: "10px",
-                  padding: "10px 30px",
-                  fontSize: "1.2rem",
-                  fontWeight: "bold",
-                  borderRadius: "20px",
-                  margin: "0 auto",
-                  boxShadow: "0 4px 8px rgba(0, 0, 0, 0.3)",
-                }}
               >
                 <FaPlay className="me-2" />
                 Start Watching Now

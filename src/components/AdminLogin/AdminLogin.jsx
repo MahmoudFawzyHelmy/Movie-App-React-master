@@ -4,6 +4,7 @@ import { checkAdminPassword, checkIfAdminLogged } from "../../API/FetchData";
 import SharedBtn from "../../SharedBtn";
 import "./AdminLogin.css";
 import { motion } from "framer-motion";
+import adminIllustration from "../../assets/admin.svg";
 
 export default function AdminLogin() {
   const navigate = useNavigate();
@@ -72,7 +73,7 @@ export default function AdminLogin() {
             transition={{ delay: 0.3, duration: 0.6 }}
           >
             <img
-              src="../../../src/assets/admin.svg"
+              src={adminIllustration}
               alt="Admin Login"
               className="img-fluid w-75"
             />

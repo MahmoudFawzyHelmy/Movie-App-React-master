@@ -15,7 +15,7 @@ export default function BoardHeader({ onSearch, onAdd, onSignOut }) {
       <h2 className="text-white text-center mb-4">
         Welcome, This Is Our Collection Of Movies & Series
       </h2>
-      <div className="d-flex justify-content-between flex-wrap  align-items-center">
+      <div className="board-header d-flex justify-content-between flex-wrap align-items-center">
         <div className="action-buttons">
           <Button variant="red-accent" onClick={onAdd}>
             <FaPlus /> Add New Item

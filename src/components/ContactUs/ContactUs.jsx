@@ -1,7 +1,6 @@
-import React, { useState } from "react";
-import { Row, Col, Form } from "react-bootstrap";
 import { motion } from "framer-motion";
 import SharedBtn from "../../SharedBtn";
+import subscriptionImage from "../../assets/Sub.png";
 import "./contact-us.css";
 
 export function ContactUs() {
@@ -26,7 +25,7 @@ export function ContactUs() {
               <div className="main__image">
                 <motion.img
                   className="w-100"
-                  src="../../src/assets/Sub.png"
+                  src={subscriptionImage}
                   alt="Sub Image"
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
@@ -45,27 +44,26 @@ export function ContactUs() {
               viewport={{ once: true, amount: 0.3 }}
             >
               <motion.form
-                className="row g-3 shadow-sm rounded"
+                className="row g-3 shadow-sm rounded contact-form"
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
                 viewport={{ once: true }}
               >
                 <div className="col-md-6">
-                  <label htmlFor="fristName" className="form-label">
-                    Frist Name
+                  <label htmlFor="firstName" className="form-label">
+                    First Name
                   </label>
                   <input
                     type="text"
-                    placeholder="Enter Frist Name"
+                    placeholder="Enter First Name"
                     className="form-control px-2 py-2 py-lg-3"
-                    id="fristName"
+                    id="firstName"
                   />
                 </div>
                 <div className="col-md-6">
                   <label
                     htmlFor="lastName"
-                    placeholder="Enter Last Name"
                     className="form-label"
                   >
                     Last Name

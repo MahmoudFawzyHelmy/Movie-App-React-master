@@ -16,6 +16,7 @@ import MovieDetails from "./components/MovieDetails/MovieDetails";
 import MovieForm from "./components/MovieForm/MovieForm";
 import Faq from "./components/Support/Faq";
 import ProtectedRoute from "./components/ProtectedRoute/ProtectedRoute";
+import "./styles/site-refresh.css";
 
 const router = createBrowserRouter([
   {

@@ -7,7 +7,6 @@ import "./navbar.css";
 import { Link, NavLink } from "react-router-dom";
 import { MoviesList } from "../MoviesList/MoviesList";
 import { useEffect, useRef, useState } from "react";
-import LogoImage from "../../../public/img/Logo.svg";
 export default function AppNavbar() {
   const [isSearching, setIsSearching] = useState(false);
   const [inputVal, setInputVal] = useState("");
@@ -56,20 +55,20 @@ export default function AppNavbar() {
         </Link>
         <Navbar.Toggle aria-controls="navbarScroll" />
         <Navbar.Collapse id="navbarScroll">
-          <Nav className="me-auto my-2 my-lg-0 gap-3" navbarScroll>
-            <NavLink to="/" className="nav-link text-white ">
+          <Nav className="me-auto my-2 my-lg-0 gap-2" navbarScroll>
+            <NavLink to="/" end className="nav-link">
               Home
             </NavLink>
-            <NavLink to="/movies&shows" className="nav-link text-white">
+            <NavLink to="/movies&shows" className="nav-link">
               Movies & Shows
             </NavLink>
-            <NavLink to="faq" className="nav-link text-white">
+            <NavLink to="/faq" className="nav-link">
               FAQ
             </NavLink>
-            <NavLink to="/contact-us" className="nav-link text-white">
+            <NavLink to="/contact-us" className="nav-link">
               Contact Us
             </NavLink>
-            <NavLink to="about" className="nav-link text-white">
+            <NavLink to="/about" className="nav-link">
               About
             </NavLink>
           </Nav>

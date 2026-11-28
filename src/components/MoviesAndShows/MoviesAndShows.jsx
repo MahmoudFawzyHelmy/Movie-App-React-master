@@ -108,44 +108,36 @@ export function MoviesAndShows() {
 
   return (
     <Container
-      className="mt-3"
+      className="movies-page mt-3"
       style={{ color: "#fff" }}
       initial="hidden"
       animate="visible"
       variants={containerVariants}
     >
-      <motion.h1 className="text-center mb-5 fw-bold" variants={titleVariants}>
-        Movies
-      </motion.h1>
+      <motion.header className="page-intro" variants={titleVariants}>
+        <span className="eyebrow">Explore the collection</span>
+        <h1 className="fw-bold">Movies &amp; Shows</h1>
+        <p>Find your next favorite from our hand-picked collection.</p>
+      </motion.header>
 
       <motion.div variants={formVariants}>
         <Form className="d-flex mb-4 justify-content-center align-items-center">
-          <InputGroup className="w-50">
+          <InputGroup className="movie-search">
             <motion.div whileHover={{ scale: 1.01 }} style={{ width: "100%" }}>
               <Form.Control
                 type="text"
                 placeholder="Search..."
                 onChange={getInputValues}
                 className="fw-bold"
-                style={{
-                  backgroundColor: "#111",
-                  color: "#fff",
-                  borderColor: "#333",
-                }}
               />
             </motion.div>
           </InputGroup>
           <motion.div
             whileHover={{ scale: 1.02 }}
-            style={{ marginLeft: "1rem" }}
+            className="genre-filter"
           >
             <Form.Select
-              style={{
-                width: "200px",
-                fontWeight: "bold",
-                backgroundColor: "#111",
-                color: "#fff",
-              }}
+              className="fw-bold"
               onChange={(e) => setSelectedGenre(e.target.value)}
               value={selectedGenre}
             >

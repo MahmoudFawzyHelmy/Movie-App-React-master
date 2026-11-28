@@ -56,7 +56,7 @@ const AboutUs = () => {
                   enjoying movies. We're here to make your movie experience
                   extraordinary.
                 </p>
-                <Link to="/movies">
+                <Link to="/movies&shows">
                   <SharedBtn>Start Exploring</SharedBtn>
                 </Link>
               </motion.div>

@@ -100,16 +100,15 @@ function Question({ question }) {
           {question.id}
         </span>
         <h5 className="qusetion fw-normal">{question.question}</h5>
-        <span className="question__cloapse" onClick={toggle}>
-          <img
-            src={
-              isOpen
-                ? "../../../src/assets/Icon-plus.svg"
-                : "../../../src/assets/Icon.svg"
-            }
-            alt=""
-          />
-        </span>
+        <button
+          type="button"
+          className="question__collapse"
+          onClick={toggle}
+          aria-expanded={isOpen}
+          aria-label={`${isOpen ? "Close" : "Open"} ${question.question}`}
+        >
+          {isOpen ? "−" : "+"}
+        </button>
       </div>
 
       <AnimatePresence>

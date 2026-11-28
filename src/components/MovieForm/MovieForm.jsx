@@ -169,10 +169,10 @@ const MovieForm = () => {
   //Movie Form Template
   return (
     <div className="container">
-      <h2 className="mb-4">{isAddMode ? "Add New Movie" : "Edit Movie"}</h2>
+      <h2 className="page-intro mb-4">{isAddMode ? "Add New Movie" : "Edit Movie"}</h2>
       <form
         onSubmit={handleSubmit}
-        className="manegment__form p-5 rounded-2 shadow-lg"
+        className="manegment__form movie-form p-4 p-md-5 rounded-4 shadow-lg"
       >
         <div className="mb-3">
           <label htmlFor="Title" className="form-label">
